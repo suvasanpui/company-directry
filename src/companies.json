@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "name": "Innovate Inc.",
+    "industry": "Technology",
+    "location": "San Francisco",
+    "description": "A leading tech company specializing in AI."
+  },
+  {
+    "id": 2,
+    "name": "Green Solutions",
+    "industry": "Renewable Energy",
+    "location": "New York",
+    "description": "Pioneering sustainable energy solutions."
+  },
+  {
+    "id": 3,
+    "name": "Healthify",
+    "industry": "Healthcare",
+    "location": "Chicago",
+    "description": "A startup revolutionizing personal health monitoring."
+  },
+  {
+    "id": 4,
+    "name": "FoodieFinds",
+    "industry": "Food & Beverage",
+    "location": "Los Angeles",
+    "description": "A platform for discovering unique culinary experiences."
+  },
+  {
+    "id": 5,
+    "name": "AutoInnovate",
+    "industry": "Automotive",
+    "location": "Detroit",
+    "description": "Developing next-generation autonomous vehicles."
+  },
+  {
+    "id": 6,
+    "name": "FinSecure",
+    "industry": "Finance",
+    "location": "New York",
+    "description": "Providing secure and transparent financial services."
+  },
+  {
+    "id": 7,
+    "name": "EduGrowth",
+    "industry": "Education",
+    "location": "Boston",
+    "description": "An online learning platform for all ages."
+  },
+  {
+    "id": 8,
+    "name": "StyleSphere",
+    "industry": "Fashion",
+    "location": "Paris",
+    "description": "A global marketplace for independent fashion designers."
+  },
+  {
+    "id": 9,
+    "name": "ConnectSphere",
+    "industry": "Social Media",
+    "location": "San Francisco",
+    "description": "A new social network focused on real-world connections."
+  },
+  {
+    "id": 10,
+    "name": "BuildRight",
+    "industry": "Construction",
+    "location": "Houston",
+    "description": "Innovating the construction industry with sustainable practices."
+  }
+]
